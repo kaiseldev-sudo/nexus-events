@@ -1,0 +1,80 @@
+-- Seed Data for Nexus Events
+-- This file contains sample data for testing and development
+-- Run this AFTER running schema.sql
+
+-- Note: This seed data assumes you have at least one user in auth.users
+-- Replace the UUIDs with actual user IDs from your auth.users table
+
+-- Insert sample preferences (optional - depends on your user IDs)
+-- INSERT INTO user_preferences (user_id, preference) VALUES
+-- ('your-user-uuid-here', 'Technology'),
+-- ('your-user-uuid-here', 'Music'),
+-- ('your-user-uuid-here', 'Business');
+
+-- Sample Events (replace organizer_id with actual user UUIDs)
+-- INSERT INTO events (
+--     id,
+--     title,
+--     description,
+--     date,
+--     time,
+--     duration,
+--     location,
+--     category,
+--     image_url,
+--     organizer_id,
+--     price,
+--     capacity,
+--     registration_deadline,
+--     status
+-- ) VALUES
+-- (
+--     uuid_generate_v4(),
+--     'Neon Cyberpunk Night',
+--     'Immerse yourself in a dystopian futuristic setting with synthwave music, neon art installations, and cosplay contests.',
+--     '2024-06-15',
+--     '20:00:00',
+--     '5 hours',
+--     'Sector 7, Downtown',
+--     'Music',
+--     'https://picsum.photos/800/600?random=1',
+--     'your-organizer-uuid-here',
+--     25.00,
+--     500,
+--     '2024-06-14',
+--     'active'
+-- ),
+-- (
+--     uuid_generate_v4(),
+--     'AI & Robotics Summit',
+--     'The annual gathering of the brightest minds in artificial intelligence and robotics. Keynotes, workshops, and live demos.',
+--     '2024-06-20',
+--     '09:00:00',
+--     '2 days',
+--     'Tech Hub Convention Center',
+--     'Technology',
+--     'https://picsum.photos/800/600?random=2',
+--     'your-organizer-uuid-here',
+--     150.00,
+--     2000,
+--     '2024-06-18',
+--     'active'
+-- );
+
+-- Sample Event Tags
+-- INSERT INTO event_tags (event_id, tag) VALUES
+-- ('event-uuid-1', 'Synthwave'),
+-- ('event-uuid-1', 'Cyberpunk'),
+-- ('event-uuid-1', 'Neon'),
+-- ('event-uuid-2', 'AI'),
+-- ('event-uuid-2', 'Robotics'),
+-- ('event-uuid-2', 'Innovation');
+
+-- Note: To use this seed file:
+-- 1. First, create some users through your app's signup flow
+-- 2. Get their UUIDs from the auth.users table or profiles table
+-- 3. Replace 'your-user-uuid-here' and 'your-organizer-uuid-here' with actual UUIDs
+-- 4. Replace 'event-uuid-1', 'event-uuid-2' with actual event UUIDs
+-- 5. Uncomment the INSERT statements
+-- 6. Run the seed file
+
